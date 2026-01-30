@@ -1,0 +1,38 @@
+# build output
+dist/
+
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.production
+.env.*
+.env.*.local
+
+# Vercel
+.vercel/
+
+# secrets / keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# private scratch
+_private/
+
+# macOS-specific files
+.DS_Store
+
+# jetbrains setting folder
+.idea/
