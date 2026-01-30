@@ -22,6 +22,10 @@ pnpm-debug.log*
 # Vercel
 .vercel/
 
+# Playwright
+test-results/
+playwright-report/
+
 # secrets / keys
 *.pem
 *.key
