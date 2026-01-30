@@ -40,3 +40,6 @@ _private/
 
 # jetbrains setting folder
 .idea/
+
+# editor settings
+.vscode/
