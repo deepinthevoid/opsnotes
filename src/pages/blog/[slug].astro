@@ -4,8 +4,9 @@ import { getCollection } from "astro:content";
 
 export async function getStaticPaths() {
   const posts = await getCollection("posts");
+  const now = new Date();
   return posts
-    .filter((post) => !post.data.draft)
+    .filter((post) => !post.data.draft && post.data.pubDate <= now)
     .map((post) => ({
       params: { slug: post.data.slug ?? post.slug },
       props: { post },

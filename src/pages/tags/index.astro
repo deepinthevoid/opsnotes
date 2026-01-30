@@ -2,7 +2,10 @@
 import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 
-const posts = (await getCollection("posts")).filter((post) => !post.data.draft);
+const now = new Date();
+const posts = (await getCollection("posts")).filter(
+  (post) => !post.data.draft && post.data.pubDate <= now
+);
 const tagCounts = new Map();
 
 for (const post of posts) {

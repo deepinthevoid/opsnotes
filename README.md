@@ -52,6 +52,10 @@ src/content/posts/my-new-post.md
 2) Add frontmatter and content.
 3) Run `npm run dev` and visit http://localhost:4321/blog/
 
+## Scheduled posts
+
+Posts with a `pubDate` in the future are treated as scheduled and will not appear on the home page, blog index, tags, or RSS until that date.
+
 ## Tags
 
 Add tags in frontmatter and browse them at http://localhost:4321/tags/.

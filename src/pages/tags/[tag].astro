@@ -3,7 +3,10 @@ import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 
 export async function getStaticPaths() {
-  const posts = (await getCollection("posts")).filter((post) => !post.data.draft);
+  const now = new Date();
+  const posts = (await getCollection("posts")).filter(
+    (post) => !post.data.draft && post.data.pubDate <= now
+  );
   const tags = new Set();
 
   for (const post of posts) {
@@ -16,8 +19,9 @@ export async function getStaticPaths() {
 }
 
 const { tag } = Astro.params;
+const now = new Date();
 const posts = (await getCollection("posts"))
-  .filter((post) => !post.data.draft)
+  .filter((post) => !post.data.draft && post.data.pubDate <= now)
   .filter((post) => post.data.tags.includes(tag))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---

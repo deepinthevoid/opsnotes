@@ -2,8 +2,9 @@
 import Layout from "../../layouts/Layout.astro";
 import { getCollection } from "astro:content";
 
+const now = new Date();
 const posts = (await getCollection("posts"))
-  .filter((post) => !post.data.draft)
+  .filter((post) => !post.data.draft && post.data.pubDate <= now)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
