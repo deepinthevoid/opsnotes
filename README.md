@@ -80,3 +80,7 @@ For production, set `SITE` (e.g., in Vercel Environment Variables) to your publi
 | `npm run test:ui` | Run Playwright in UI mode |
 | `npm run test:debug` | Run Playwright in debug mode |
 | `npm run astro ...` | Run Astro CLI commands |
+
+## CI
+
+GitHub Actions runs `npm test` on pull requests and pushes to `main`. Protect `main` by requiring the CI check to pass before merge.
