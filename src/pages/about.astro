@@ -1,0 +1,108 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="About | Ops Notes" description="Why Ops Notes exists, who it is for, and how it is written." wide>
+	<h1>About Ops Notes</h1>
+
+	<section class="block">
+		<p>
+			Ops Notes is a working notebook that documents how modern systems behave under scale,
+			authority, and constraint.
+		</p>
+		<p>
+			The focus is not on ideals, intent, or stated values. It is on observable behavior.
+			Specifically: how organizations, institutions, and governance structures change once
+			learning becomes expensive and risk avoidance becomes dominant.
+		</p>
+		<p>
+			This site is concerned with failure modes that are structural rather than accidental.
+			Patterns that recur across industries, domains, and organizational sizes. Outcomes that
+			persist even when individual actors are competent and well-intentioned.
+		</p>
+
+		<h2>Method</h2>
+		<ul>
+			<li>Claims are grounded in mechanisms, not motives.</li>
+			<li>Strong conclusions require evidence or repeated operational exposure.</li>
+			<li>Personal experience is used only to establish positional context.</li>
+			<li>Costs, tradeoffs, and downstream effects are named explicitly.</li>
+			<li>Uncertainty is stated where evidence is incomplete.</li>
+		</ul>
+		<p>
+			These notes are not neutral, but they are accountable. Assertions are meant to be
+			defensible, falsifiable, and open to revision.
+		</p>
+		<p>
+			Where possible, source material, precedent, or primary documentation is included. Where it
+			is not, the limits of inference are stated directly.
+		</p>
+
+		<h2>Audience</h2>
+		<p>Ops Notes is written for people who operate inside real systems.</p>
+		<p>
+			Founders, executives, senior engineers, operators, and leaders with direct responsibility
+			for outcomes. People who recognize failure modes because they have lived with them, not
+			because they have read about them.
+		</p>
+		<p>
+			This site is not written to persuade a general audience or to perform balance for its own
+			sake. Recognition matters more than agreement.
+		</p>
+		<p>
+			If you have experienced these dynamics firsthand, the goal is clarity. If you have not,
+			this site is unlikely to be persuasive.
+		</p>
+
+		<h2>Exclusions</h2>
+		<p>Ops Notes is deliberately incompatible with:</p>
+		<ul>
+			<li>Dominance based leadership models.</li>
+			<li>Claims of certainty that resist scrutiny.</li>
+			<li>Epistemic closure framed as stability.</li>
+			<li>Authority that cannot be questioned or reviewed.</li>
+		</ul>
+		<p>
+			This is not commentary from outside the system. It is documentation from proximity, written
+			with the expectation of accountability.
+		</p>
+		<p>
+			Readers committed to models that prioritize control over learning are not the audience.
+		</p>
+
+		<h2>Author Position</h2>
+		<p>
+			This work is written by someone with long-term proximity to the systems being examined.
+		</p>
+		<p>
+			That includes experience across organizations ranging from early stage startups to large
+			enterprises, and across multiple technical and organizational domains. The conclusions here
+			are informed by repeated exposure to the same patterns appearing in different contexts, not
+			by any single role, title, or institution.
+		</p>
+		<p>This background does not confer correctness. It establishes vantage point.</p>
+		<p>
+			If these notes are useful, it will be because the patterns are recognizable. If they are
+			not, the limitation is acknowledged.
+		</p>
+	</section>
+</Layout>
+
+<style>
+	.block {
+		padding: 20px;
+		border: 1px solid #ddd4c6;
+		border-radius: 12px;
+		background: #fffdf8;
+		margin-bottom: 20px;
+	}
+
+	.block h2 {
+		margin-top: 0;
+	}
+
+	.block ul {
+		margin: 0;
+		padding-left: 18px;
+	}
+</style>

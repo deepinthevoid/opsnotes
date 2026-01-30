@@ -34,6 +34,7 @@ playwright-report/
 
 # private scratch
 _private/
+_scratch/
 
 # macOS-specific files
 .DS_Store
